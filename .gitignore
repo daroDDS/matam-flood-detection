@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+*.tif
+*.tiff
+*.geotiff
+*.shp
+*.dbf
+*.shx
+*.prj
+*.geojson
+
+# YOLO
+runs/
+datasets_yolo/
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.venv/
+venv/
